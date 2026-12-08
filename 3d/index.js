@@ -8396,7 +8396,7 @@ function AnimationPathPanel({
 
 // components/sogs-migrated-viewer/CanyonCompass.tsx
 var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
-var COMPASS_OUTLINE = "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/NorthOutline.svg";
+var COMPASS_OUTLINE = "assets/shared-icons/FigmaSVGButtons/NorthOutline.svg";
 var COMPASS_ICON_FIXED_ROTATION_DEG = 45;
 function CanyonCompass({ rotationDeg, onClick, ariaLabel = "Face north" }) {
   return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("button", { type: "button", id: "compassButton", className: "menu-button", onClick, "aria-label": ariaLabel, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
@@ -8420,10 +8420,10 @@ function CanyonCompassLive({ onClick, compassAriaLabel }) {
 // components/sogs-migrated-viewer/CanyonDetailsPanel.tsx
 var import_react3 = __toESM(require_react(), 1);
 var import_jsx_runtime4 = __toESM(require_jsx_runtime(), 1);
-var DETAILS_ICON = "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/DetailsIconDefault.svg";
-var CLOSE_ICON = "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/Close2IconDefault.svg";
-var FULLSCREEN_ICON = "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/FullScreenIconDefault.svg";
-var MINIMIZE_ICON = "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/MinimizeIconDefault.svg";
+var DETAILS_ICON = "assets/shared-icons/FigmaSVGButtons/DetailsIconDefault.svg";
+var CLOSE_ICON = "assets/shared-icons/FigmaSVGButtons/Close2IconDefault.svg";
+var FULLSCREEN_ICON = "assets/shared-icons/FigmaSVGButtons/FullScreenIconDefault.svg";
+var MINIMIZE_ICON = "assets/shared-icons/FigmaSVGButtons/MinimizeIconDefault.svg";
 function CanyonDetailsMenuButton({ disabled, open, onToggle }) {
   return /* @__PURE__ */ (0, import_jsx_runtime4.jsx)(
     "button",
@@ -8507,7 +8507,7 @@ function CanyonDetailsPanel({ open, onClose }) {
 // components/sogs-migrated-viewer/CanyonPhotoModal.tsx
 var import_react4 = __toESM(require_react(), 1);
 var import_jsx_runtime5 = __toESM(require_jsx_runtime(), 1);
-var CLOSE_ICON2 = "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/Close2IconDefault.svg";
+var CLOSE_ICON2 = "assets/shared-icons/FigmaSVGButtons/Close2IconDefault.svg";
 var TAP_DOT_IDLE_PRELOAD_COUNT = 1;
 var TAP_DOT_OPEN_PRELOAD_AHEAD = 3;
 var TAP_DOT_RECENT_KEEP_BEHIND = 3;
@@ -14900,7 +14900,7 @@ function SoldOverlays({ enabled, hotspots, poseRef, containerRef }) {
 // components/sogs-migrated-viewer/TapDotsOverlay.tsx
 var import_react7 = __toESM(require_react(), 1);
 var import_jsx_runtime9 = __toESM(require_jsx_runtime(), 1);
-var TAPDOT_CAMERA_ICON = "https://raw.githubusercontent.com/HansenHomeAI/WhiteCameraIcon/main/3TestIcons-9.png";
+var TAPDOT_CAMERA_ICON = "assets/shared-icons/WhiteCameraIcon/3TestIcons-9.png";
 var TAP_DOT_DEFAULT_MIN_DISTANCE = 0.04;
 var TAP_DOT_DEFAULT_MAX_VISIBLE_DISTANCE = 0.24;
 var TAP_DOT_OPACITY_ANIMATION_MS = 400;
