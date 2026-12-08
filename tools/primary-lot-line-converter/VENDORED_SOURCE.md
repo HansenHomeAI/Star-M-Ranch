@@ -1,6 +1,6 @@
 # Vendored Source
 
-Source repository: `HansenHomeAI/primary-lot-line-converter`
+Source repository: `primary-lot-line-converter`
 
 Source commit: `a67b7d8` (`Document local dev URL`)
 

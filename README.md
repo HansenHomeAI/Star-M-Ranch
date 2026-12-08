@@ -17,7 +17,7 @@ Developer tools in the shell (splat position/rotation helpers) are hidden by def
 
 ## Lot-line converter page
 
-The hidden converter route lives at `/lot-line-converter/`. It vendors the `HansenHomeAI/primary-lot-line-converter` reference project under `tools/primary-lot-line-converter` and adds a static browser-side page for highlighted lot-line screenshots. The page exports image-derived KML, GeoJSON, and metadata using `relative_0_0` coordinates, plus a direct verified Star M Ranch KML/GeoJSON shortcut from the county parcel data.
+The hidden converter route lives at `/lot-line-converter/`. It vendors the `primary-lot-line-converter` reference project under `tools/primary-lot-line-converter` and adds a static browser-side page for highlighted lot-line screenshots. The page exports image-derived KML, GeoJSON, and metadata using `relative_0_0` coordinates, plus a direct verified Star M Ranch KML/GeoJSON shortcut from the county parcel data.
 
 ## Lot-line data
 
